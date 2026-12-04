@@ -1,0 +1,27 @@
+{
+  "name": "framework-challenge",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "node chrono-build.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Super-0/framework-challenge.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Super-0/framework-challenge/issues"
+  },
+  "homepage": "https://github.com/Super-0/framework-challenge#readme",
+  "dependencies": {},
+  "devDependencies": {
+    "tailwindcss": "4.1.18",
+    "@tailwindcss/cli": "4.1.18"
+  }
+}

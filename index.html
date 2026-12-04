@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Explore · CHRONO</title>
+  <link rel="stylesheet" href="chrono.css">
+  <script type="module" src="chrono.js"></script>
+</head>
+<body data-page="explore">
+<header class="border-b border-stone-200">
+  <nav class="shell flex min-h-20 items-center justify-between gap-4" aria-label="Main navigation">
+    <a class="brand" href="index.html"><span aria-hidden="true">◷</span> CHRONO</a>
+    <div class="flex items-center gap-4 text-sm font-semibold sm:gap-7">
+      <a href="index.html" aria-current="page">Explore</a>
+      <a class="outlined" href="custom.html">Custom trip</a>
+    </div>
+  </nav>
+</header>
+<main class="shell py-9 sm:py-12">
+  <h1>Explore time travel</h1>
+  <form id="search" class="search mt-6" role="search">
+    <label>Where <input name="where" type="search" maxlength="80" placeholder="Any destination"></label>
+    <label>When <input name="when" type="search" maxlength="40" placeholder="Any year"></label>
+    <label>Who <select name="travelers" aria-label="Travelers"><option value="1">1 traveler</option><option value="2">2 travelers</option><option value="3">3 travelers</option><option value="4">4 travelers</option><option value="5">5 travelers</option><option value="6">6 travelers</option></select></label>
+    <button class="primary" type="submit">Search</button>
+  </form>
+  <div id="eras" class="my-6 flex flex-wrap gap-2 border-b border-stone-200 pb-5" role="group" aria-label="Filter by era"></div>
+  <div class="mb-5 flex flex-wrap items-baseline justify-between gap-2">
+    <h2>Destinations</h2><p id="results" class="text-sm text-stone-600" role="status"></p>
+  </div>
+  <div id="catalog" class="grid grid-cols-1 gap-x-6 gap-y-9 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+      <article>
+        <button class="trip-card text-left" type="button" data-trip="egypt" aria-haspopup="dialog" aria-label="View Ancient Egypt, 2500 BCE">
+          <span class="relative block">
+            <img class="trip-image" src="chrono-assets/egypt.webp" alt="The pyramids across the Giza plateau">
+            <span class="photo-label">Modern photo</span>
+          </span>
+          <span class="mt-3 flex flex-wrap items-baseline justify-between gap-x-2">
+            <strong>Ancient Egypt</strong>
+            <span class="risk">Danger 6/10</span>
+          </span>
+          <span class="block text-sm text-stone-600">2500 BCE · Giza, Egypt</span>
+          <span class="mt-1 block text-sm"><strong>$840</strong> / traveler</span>
+        </button>
+      </article>
+      <article>
+        <button class="trip-card text-left" type="button" data-trip="rome" aria-haspopup="dialog" aria-label="View Ancient Rome, 100 CE">
+          <span class="relative block">
+            <img class="trip-image" src="chrono-assets/rome.webp" alt="The exterior of the Colosseum">
+            <span class="photo-label">Modern photo</span>
+          </span>
+          <span class="mt-3 flex flex-wrap items-baseline justify-between gap-x-2">
+            <strong>Ancient Rome</strong>
+            <span class="risk">Danger 6/10</span>
+          </span>
+          <span class="block text-sm text-stone-600">100 CE · Rome, Italy</span>
+          <span class="mt-1 block text-sm"><strong>$780</strong> / traveler</span>
+        </button>
+      </article>
+      <article>
+        <button class="trip-card text-left" type="button" data-trip="england" aria-haspopup="dialog" aria-label="View Medieval England, 1300">
+          <span class="relative block">
+            <img class="trip-image" src="chrono-assets/england.webp" alt="Timber-framed buildings along the Shambles">
+            <span class="photo-label">Modern photo</span>
+          </span>
+          <span class="mt-3 flex flex-wrap items-baseline justify-between gap-x-2">
+            <strong>Medieval England</strong>
+            <span class="risk">Danger 7/10</span>
+          </span>
+          <span class="block text-sm text-stone-600">1300 · York, England</span>
+          <span class="mt-1 block text-sm"><strong>$690</strong> / traveler</span>
+        </button>
+      </article>
+      <article>
+        <button class="trip-card text-left" type="button" data-trip="edo" aria-haspopup="dialog" aria-label="View Edo Japan, 1603">
+          <span class="relative block">
+            <img class="trip-image" src="chrono-assets/edo.webp" alt="Yasaka Pagoda above the streets of Kyoto">
+            <span class="photo-label">Modern photo</span>
+          </span>
+          <span class="mt-3 flex flex-wrap items-baseline justify-between gap-x-2">
+            <strong>Edo Japan</strong>
+            <span class="risk">Danger 5/10</span>
+          </span>
+          <span class="block text-sm text-stone-600">1603 · Kyoto, Japan</span>
+          <span class="mt-1 block text-sm"><strong>$740</strong> / traveler</span>
+        </button>
+      </article>
+      <article>
+        <button class="trip-card text-left" type="button" data-trip="pirates" aria-haspopup="dialog" aria-label="View Pirate Caribbean, 1715">
+          <span class="relative block">
+            <img class="trip-image" src="chrono-assets/pirates.webp" alt="Engraved portrait of Blackbeard" loading="lazy">
+            <span class="photo-label">1724 engraving</span>
+          </span>
+          <span class="mt-3 flex flex-wrap items-baseline justify-between gap-x-2">
+            <strong>Pirate Caribbean</strong>
+            <span class="risk">Danger 8/10</span>
+          </span>
+          <span class="block text-sm text-stone-600">1715 · Caribbean Sea</span>
+          <span class="mt-1 block text-sm"><strong>$890</strong> / traveler</span>
+        </button>
+      </article>
+      <article>
+        <button class="trip-card text-left" type="button" data-trip="detroit" aria-haspopup="dialog" aria-label="View Detroit, 1955">
+          <span class="relative block">
+            <img class="trip-image" src="chrono-assets/detroit.webp" alt="Traffic on Woodward Avenue in 1959" loading="lazy">
+            <span class="photo-label">1959 archival photo</span>
+          </span>
+          <span class="mt-3 flex flex-wrap items-baseline justify-between gap-x-2">
+            <strong>Detroit</strong>
+            <span class="risk">Danger 2/10</span>
+          </span>
+          <span class="block text-sm text-stone-600">1955 · Michigan, USA</span>
+          <span class="mt-1 block text-sm"><strong>$460</strong> / traveler</span>
+        </button>
+      </article>
+      <article>
+        <button class="trip-card text-left" type="button" data-trip="tokyo" aria-haspopup="dialog" aria-label="View Tokyo, 1988">
+          <span class="relative block">
+            <img class="trip-image" src="chrono-assets/tokyo.webp" alt="An archival view of Tokyo from 1987" loading="lazy">
+            <span class="photo-label">1987 archival photo</span>
+          </span>
+          <span class="mt-3 flex flex-wrap items-baseline justify-between gap-x-2">
+            <strong>Tokyo</strong>
+            <span class="risk">Danger 2/10</span>
+          </span>
+          <span class="block text-sm text-stone-600">1988 · Tokyo, Japan</span>
+          <span class="mt-1 block text-sm"><strong>$520</strong> / traveler</span>
+        </button>
+      </article>
+      <article>
+        <button class="trip-card text-left" type="button" data-trip="cyberpunk" aria-haspopup="dialog" aria-label="View Cyberpunk Tokyo, 2200">
+          <span class="relative block">
+            <img class="trip-image" src="chrono-assets/cyberpunk.webp" alt="Neon signs and taxis in Shinjuku" loading="lazy">
+            <span class="photo-label">Modern photo</span>
+          </span>
+          <span class="mt-3 flex flex-wrap items-baseline justify-between gap-x-2">
+            <strong>Cyberpunk Tokyo</strong>
+            <span class="risk">Danger 4/10</span>
+          </span>
+          <span class="block text-sm text-stone-600">2200 · Tokyo, Japan</span>
+          <span class="mt-1 block text-sm"><strong>$980</strong> / traveler</span>
+        </button>
+      </article>
+      <article>
+        <button class="trip-card text-left" type="button" data-trip="mars" aria-haspopup="dialog" aria-label="View Martian Colony, 2120">
+          <span class="relative block">
+            <img class="trip-image" src="chrono-assets/mars.webp" alt="Astronauts and a proposed habitat on Mars" loading="lazy">
+            <span class="photo-label">NASA concept art</span>
+          </span>
+          <span class="mt-3 flex flex-wrap items-baseline justify-between gap-x-2">
+            <strong>Martian Colony</strong>
+            <span class="risk">Danger 8/10</span>
+          </span>
+          <span class="block text-sm text-stone-600">2120 · Mars</span>
+          <span class="mt-1 block text-sm"><strong>$1,480</strong> / traveler</span>
+        </button>
+      </article>
+      <article>
+        <button class="trip-card text-left" type="button" data-trip="jurassic" aria-haspopup="dialog" aria-label="View Jurassic Earth, 150 million years ago">
+          <span class="relative block">
+            <img class="trip-image" src="chrono-assets/jurassic.webp" alt="Illustration of an Allosaurus" loading="lazy">
+            <span class="photo-label">Scientific illustration</span>
+          </span>
+          <span class="mt-3 flex flex-wrap items-baseline justify-between gap-x-2">
+            <strong>Jurassic Earth</strong>
+            <span class="risk">Danger 9/10</span>
+          </span>
+          <span class="block text-sm text-stone-600">150 million years ago · Late Jurassic Earth</span>
+          <span class="mt-1 block text-sm"><strong>$1,240</strong> / traveler</span>
+        </button>
+      </article>
+    </div>
+  <div id="empty" hidden class="rounded-2xl border border-stone-200 p-6">
+    <p>No destinations match your search.</p>
+    <button id="reset" class="outlined mt-4" type="button">Clear filters</button>
+    <a class="ml-3 underline" href="custom.html">Plan a custom trip</a>
+  </div>
+  <details id="credits" class="mt-12 rounded-xl border border-stone-200 p-4">
+    <summary class="cursor-pointer font-semibold">Image credits</summary>
+    <p class="mt-3 text-sm text-stone-600">Images are resized and may be cropped to fit. Modern photos illustrate the setting. Archival images show the date listed in the credit.</p>
+    <ul id="credit-list" class="mt-3 space-y-2 text-sm"></ul>
+  </details>
+</main>
+<dialog id="trip-dialog" class="trip-dialog" aria-labelledby="trip-title"></dialog>
+<footer class="border-t border-stone-200">
+  <div class="shell flex flex-wrap justify-between gap-3 py-6 text-sm text-stone-600">
+    <span>CHRONO · MI 349 Framework Challenge</span>
+    <a href="index.html#credits">Image credits</a>
+  </div>
+</footer>
+</body>
+</html>

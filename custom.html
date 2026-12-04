@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Custom trip · CHRONO</title>
+  <link rel="stylesheet" href="chrono.css">
+  <script type="module" src="chrono.js"></script>
+</head>
+<body data-page="custom">
+<header class="border-b border-stone-200">
+  <nav class="shell flex min-h-20 items-center justify-between gap-4" aria-label="Main navigation">
+    <a class="brand" href="index.html"><span aria-hidden="true">◷</span> CHRONO</a>
+    <div class="flex items-center gap-4 text-sm font-semibold sm:gap-7">
+      <a href="index.html">Explore</a>
+      <a class="outlined" href="custom.html" aria-current="page">Custom trip</a>
+    </div>
+  </nav>
+</header>
+<main class="shell py-9 sm:py-12">
+  <a class="back" href="index.html">← Explore destinations</a>
+  <div class="mt-7 max-w-xl">
+    <h1>Plan a custom trip</h1>
+    <p class="mt-3 text-stone-600">Choose your destination and arrival year.</p>
+    <form id="custom" class="mt-7 grid gap-5 rounded-2xl border border-stone-200 p-5 sm:p-7">
+      <label class="field">Destination <input name="destination" required maxlength="80" placeholder="e.g. Florence, Italy"></label>
+      <div class="grid grid-cols-2 gap-3">
+        <label class="field">Arrival year <input name="year" type="number" required min="1" max="9999" placeholder="1504"></label>
+        <label class="field">Calendar <select name="calendar"><option>CE</option><option>BCE</option></select></label>
+      </div>
+      <label class="field">Travelers <select name="travelers" aria-label="Travelers"><option value="1">1 traveler</option><option value="2">2 travelers</option><option value="3">3 travelers</option><option value="4">4 travelers</option><option value="5">5 travelers</option><option value="6">6 travelers</option></select></label>
+      <p class="text-sm text-stone-600">Estimated fare is $900 per traveler. Custom trips have an unrated danger level.</p>
+      <button class="primary justify-self-start" type="submit">Review trip</button>
+    </form>
+  </div>
+</main>
+<footer class="border-t border-stone-200">
+  <div class="shell flex flex-wrap justify-between gap-3 py-6 text-sm text-stone-600">
+    <span>CHRONO · MI 349 Framework Challenge</span>
+    <a href="index.html#credits">Image credits</a>
+  </div>
+</footer>
+</body>
+</html>

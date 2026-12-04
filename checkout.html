@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checkout · CHRONO</title>
+  <link rel="stylesheet" href="chrono.css">
+  <script type="module" src="chrono.js"></script>
+</head>
+<body data-page="checkout">
+<header class="border-b border-stone-200">
+  <nav class="shell flex min-h-20 items-center justify-between gap-4" aria-label="Main navigation">
+    <a class="brand" href="index.html"><span aria-hidden="true">◷</span> CHRONO</a>
+    <div class="flex items-center gap-4 text-sm font-semibold sm:gap-7">
+      <a href="index.html">Explore</a>
+      <a class="outlined" href="custom.html">Custom trip</a>
+    </div>
+  </nav>
+</header>
+<main class="shell py-9 sm:py-12">
+  <a id="checkout-back" class="back" href="index.html">← Explore destinations</a>
+  <h1 class="mt-7">Review your trip</h1>
+  <div id="checkout" class="mt-7"></div>
+</main>
+<dialog id="portal" aria-labelledby="portal-title">
+  <div class="portal-rings" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  <section class="portal-panel">
+    <h2 id="portal-title">Time portal</h2>
+    <p id="portal-status" role="status"></p>
+    <button id="portal-close" class="outlined" type="button">Cancel departure</button>
+  </section>
+</dialog>
+<footer class="border-t border-stone-200">
+  <div class="shell flex flex-wrap justify-between gap-3 py-6 text-sm text-stone-600">
+    <span>CHRONO · MI 349 Framework Challenge</span>
+    <a href="index.html#credits">Image credits</a>
+  </div>
+</footer>
+</body>
+</html>
